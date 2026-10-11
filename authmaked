@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+
+# just to be safe
+set -e
+
+# call prompt
+read -p "Auth to samsa servers? [Y/N]: " authprompt
+
+# prompt
+if [ "$authprompt" = "y" ] || [ "$authprompt" = "Y" ] || [ "$authprompt" = "yes" ]; then
+  printf "auth maked!"
+else
+  echo "auth failed!"
+fi
+
+exit 0
